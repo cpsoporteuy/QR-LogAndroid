@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">QR-Log</string>
+
+    <!-- Main screen -->
+    <string name="action_scan">Escanear</string>
+    <string name="action_resume_scan">Escanear otro QR</string>
+    <string name="action_scanning_active">Escaneando…</string>
+    <string name="action_upload_image">Subir imagen</string>
+    <string name="action_open_settings">Abrir configuración</string>
+    <string name="action_history">Historial</string>
+    <string name="action_toggle_flash">Alternar linterna</string>
+    <string name="action_switch_camera">Cambiar cámara</string>
+    <string name="scanner_hint_ready">Apunta a un código QR para analizarlo de forma segura</string>
+    <string name="scanner_paused_label">Escaneo en pausa</string>
+    <string name="scanner_error_no_qr_in_image">No se encontró ningún código QR en la imagen seleccionada.</string>
+    <string name="scanner_error_image_decode">No se pudo leer la imagen seleccionada. Prueba con otra foto.</string>
+    <string name="scanner_error_camera">No se pudo iniciar la cámara. Verifica los permisos o sube una imagen.</string>
+    <string name="camera_permission_title">Permiso de cámara necesario</string>
+    <string name="camera_permission_body">QR-Log necesita acceder a la cámara para escanear códigos QR en tiempo real. También puedes subir una imagen sin este permiso.</string>
+    <string name="camera_permission_grant">Permitir cámara</string>
+    <string name="camera_permission_open_settings">Abrir ajustes</string>
+
+    <!-- Confirmation modal -->
+    <string name="confirm_title_url">¿Abrir este enlace?</string>
+    <string name="confirm_title_wifi">Red Wi-Fi detectada</string>
+    <string name="confirm_title_email">¿Enviar este correo?</string>
+    <string name="confirm_title_phone">¿Llamar a este número?</string>
+    <string name="confirm_title_sms">¿Enviar este mensaje?</string>
+    <string name="confirm_title_vcard">Contacto detectado</string>
+    <string name="confirm_title_geo">¿Abrir esta ubicación?</string>
+    <string name="confirm_title_text">Texto escaneado</string>
+    <string name="confirm_title_unsafe">Enlace bloqueado por seguridad</string>
+    <string name="confirm_destination_label">A dónde lleva</string>
+    <string name="confirm_content_label">Contenido detectado</string>
+    <string name="confirm_open_browser_hint">Se abrirá en el navegador predeterminado de tu sistema.</string>
+    <string name="confirm_open_system_hint">Se abrirá en la aplicación correspondiente de tu sistema.</string>
+    <string name="confirm_action_open">Confirmar y abrir</string>
+    <string name="confirm_action_open_risky">Abrir bajo tu responsabilidad</string>
+    <string name="confirm_action_copy">Copiar</string>
+    <string name="confirm_action_copy_password">Copiar clave Wi-Fi</string>
+    <string name="confirm_action_cancel">Cancelar</string>
+    <string name="confirm_action_close">Cerrar</string>
+    <string name="confirm_copied_toast">Copiado al portapapeles</string>
+    <string name="confirm_no_app_found">No se encontró una aplicación para abrir este enlace.</string>
+    <string name="source_camera">Cámara</string>
+    <string name="source_image">Imagen</string>
+
+    <!-- Safety check card -->
+    <string name="safety_checking_title">Verificando seguridad del enlace…</string>
+    <string name="safety_checking_subtitle">Consultando bases de seguridad abiertas y analizando el destino.</string>
+    <string name="safety_safe_title">Sitio aparentemente seguro</string>
+    <string name="safety_safe_subtitle">Sin amenazas conocidas en %1$d de %2$d bases abiertas consultadas.</string>
+    <string name="safety_warning_title">Precaución recomendada</string>
+    <string name="safety_danger_title">Posible sitio peligroso</string>
+    <string name="safety_unknown_title">No se pudo verificar en línea</string>
+    <string name="safety_unknown_subtitle">Comprueba la dirección manualmente antes de abrir el enlace.</string>
+    <string name="safety_status_clean">Sin amenazas</string>
+    <string name="safety_status_flagged">Bloqueado / Riesgo</string>
+    <string name="safety_status_unavailable">No disponible</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_camera_label">Cámara preferida</string>
+    <string name="settings_camera_back">Cámara trasera</string>
+    <string name="settings_camera_front">Cámara frontal</string>
+    <string name="settings_auto_rotate">Girar según posición del celular</string>
+    <string name="settings_sound">Sonido al escanear</string>
+    <string name="settings_vibration">Vibración al escanear</string>
+    <string name="settings_security_warnings">Avisos de seguridad</string>
+    <string name="settings_save_history">Guardar historial local</string>
+    <string name="settings_auto_copy">Copiado automático</string>
+    <string name="settings_continuous_scan">Escaneo continuo</string>
+    <string name="settings_clear_history">Borrar historial</string>
+    <string name="settings_reset">Restablecer</string>
+    <string name="settings_history_cleared">Historial borrado</string>
+    <string name="settings_reset_done">Configuración restablecida</string>
+
+    <!-- History -->
+    <string name="history_title">Historial</string>
+    <string name="history_empty_title">Aún no hay escaneos</string>
+    <string name="history_empty_body">Los códigos QR que escanees con la cámara o una imagen aparecerán guardados aquí localmente.</string>
+    <string name="history_clear_all">Borrar todo</string>
+    <string name="history_delete_item">Eliminar del historial</string>
+</resources>
